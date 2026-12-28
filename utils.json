@@ -1,0 +1,138 @@
+[
+    {
+        "title": "The Shawshank Redemption",
+        "picture_link": "https://m.media-amazon.com/images/M/MV5BNzQ0ZDE5YjUtMDM4Zi00YjE0LTg1MDUtZGNkYjM1ZDE3YjQ0XkEyXkFqcGdeQXVyMTI2MjU0Mw@@._V1_FMjpg_UX1000_.jpg",
+        "year": 1994,
+        "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+        "duration": "142 minutes",
+        "genre": ["Drama"]
+    },
+    {
+        "title": "The Godfather",
+        "picture_link": "https://m.media-amazon.com/images/M/MV5BM2MyNjY3Y2EtNTc5Ni00ZmE2LWE1ZTQtYzI3ZTU4MDAyZDg2XkEyXkFqcGdeQXVyMTI2MjU0Mw@@._V1_FMjpg_UX1000_.jpg",
+        "year": 1972,
+        "description": "An organized crime dynasty's aging patriarch transfers control of his clandestine empire to his reluctant son.",
+        "duration": "175 minutes",
+        "genre": ["Crime", "Drama"]
+    },
+    {
+        "title": "The Dark Knight",
+        "picture_link": "https://m.media-amazon.com/images/M/MV5BMjIxNDc3MjQ1OV5BMl5BanBnXkFtZTcwNjU3MzU3Mg@@._V1_FMjpg_UX1000_.jpg",
+        "year": 2008,
+        "description": "When the menace known as the Joker emerges from his mysterious past, he wreaks havoc and chaos on the people of Gotham.",
+        "duration": "152 minutes",
+        "genre": ["Action", "Crime", "Drama"]
+    },
+    {
+        "title": "Pulp Fiction",
+        "picture_link": "https://m.media-amazon.com/images/M/MV5BMTc5MzU4NzA2NF5BMl5BanBnXkFtZTcwNzA2NjQwNA@@._V1_FMjpg_UX1000_.jpg",
+        "year": 1994,
+        "description": "The lives of two mob hitmen, a boxer, a gangster's wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+        "duration": "154 minutes",
+        "genre": ["Crime", "Drama"]
+    },
+    {
+        "title": "Schindler's List",
+        "picture_link": "https://m.media-amazon.com/images/M/MV5BMTc3NjEwNzA4OV5BMl5BanBnXkFtZTcwNzQyOTU4NA@@._V1_FMjpg_UX1000_.jpg",
+        "year": 1993,
+        "description": "In German-occupied Poland during World War II, industrialist Oskar Schindler saves the lives of over a thousand Jewish refugees.",
+        "duration": "195 minutes",
+        "genre": ["Biography", "Drama", "History"]
+    },
+    {
+        "title": "Fight Club",
+        "picture_link": "https://m.media-amazon.com/images/M/MV5BMTYxMjg4OTIwNF5BMl5BanBnXkFtZTcwMjE2MjQzMQ@@._V1_FMjpg_UX1000_.jpg",
+        "year": 1999,
+        "description": "'Fight Club' follows an insomniac office worker and a devil-may-care soap maker who form an underground fight club.",
+        "duration": "139 minutes",
+        "genre": ["Drama"]
+    },
+    {
+        "title": "Forrest Gump",
+        "picture_link": "https://m.media-amazon.com/images/M/MV5BMTc4NjE3NDI3MF5BMl5BanBnXkFtZTcwNzA4NTYwNA@@._V1_FMjpg_UX1000_.jpg",
+        "year": 1994,
+        "description": "'Forrest Gump' is a story about a man with a low IQ who witnesses and unwittingly influences several historical events in the 20th century.",
+        "duration": "142 minutes",
+        "genre": ["Drama", "Romance"]
+    },
+    {
+        "title": "Inception",
+        "picture_link":  "https://m.media-amazon.com/images/M/MV5BNzA3MDg2NDUxMF5BMl5BanBnXkFtZTcwMDQyNDEyMw@@._V1_FMjpg_UX1000_.jpg",
+        "year": 2010,
+        "description": "A thief who steals corporate secrets through dream-sharing technology is given a chance to have his criminal history erased.",
+        "duration": "148 minutes",
+        "genre":["Action", "Sci-Fi"]
+    },
+    {
+        "title":"The Matrix",
+        "picture_link":"https://m.media-amazon.com/images/M/MV5BNjI2NzkzOTMwNF5BMl5BanBnXkFtZTcwMzEwNTc3Mg@@._V1_FMjpg_UX1000_.jpg",
+        "year":1999,
+        "description":"A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.",
+        "duration":"136 minutes",
+        "genre":["Action", "Sci-Fi"]
+    },
+    {
+        "title":"Goodfellas",
+        "picture_link":"https://m.media-amazon.com/images/M/MV5BMjEwNjg4MDg1MV5BMl5BanBnXkFtZTgwNzQyOTU4MQ@@._V1_FMjpg_UX1000_.jpg",
+        "year":1990,
+        "description":"The story of Henry Hill and his life in the mob.",
+        "duration":"145 minutes",
+        "genre":["Biography", "Crime"]
+    },
+    {
+        "title":"The Silence of the Lambs",
+        "picture_link":"https://m.media-amazon.com/images/M/MV5BMTYzNzEwMzU3OF5BMl5BanBnXkFtZTcwNDIzODkxMQ@@._V1_FMjpg_UX1000_.jpg",
+        "year":1991,
+        "description": "A young FBI cadet must confide in an incarcerated and manipulative killer to receive his help on catching another serial killer who skins his victims.",
+        "duration": "118 minutes",
+        "genre": ["Crime", "Drama", "Thriller"]
+    },
+    {
+        "title": "Se7en",
+        "picture_link": "https://m.media-amazon.com/images/M/MV5BMTczMzA2NTAxNl5BMl5BanBnXkFtZTgwOTI3NjA4MQ@@._V1_FMjpg_UX1000_.jpg",
+        "year": 1995,
+        "description": "Two detectives hunt a serial killer who uses the seven deadly sins as his modus operandi.",
+        "duration": "127 minutes",
+        "genre": ["Crime", "Drama", "Mystery"]
+    },
+    {
+        "title": "The Usual Suspects",
+        "picture_link": "https://m.media-amazon.com/images/M/MV5BNjA2NTkxMDYzOV5BMl5BanBnXkFtZTgwNTg2ODI4MQ@@._V1_FMjpg_UX1000_.jpg",
+        "year": 1995,
+        "description": "A sole survivor tells police the events that led up to a horrific gun battle on a boat, which began when five criminals met at a seemingly random police lineup.",
+        "duration": "106 minutes",
+        "genre": ["Crime", "Mystery", "Thriller"]
+    },
+    {
+        "title": "Saving Private Ryan",
+        "picture_link": "https://m.media-amazon.com/images/M/MV5BMTc2OTYxOTAxOF5BMl5BanBnXkFtZTgwNDAxNTQyMQ@@._V1_FMjpg_UX1000_.jpg",
+        "year": 1998,
+        "description": "In the midst of World War II, U.S. Army Rangers lead an operation to rescue a paratrooper whose brothers have been killed in action.",
+        "duration": "169 minutes",
+        "genre": ["Drama","War"]
+    },
+    {
+       	"title":"Gladiator",
+       	"picture_link":"https://m.media-amazon.com/images/M/MV5BMTc3NDg2NDI4Ml5BMl5BanBnXkFtZTYwMDI2MzI3._V1_FMjpg_UX1000_.jpg",
+       	"year":"2000",
+       	"description":"A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+       	"duration":"155 minutes",
+       	"genre":["Action","Adventure","Drama"]
+    	},
+    	{
+       	"title":"The Departed",
+       	"picture_link":"https://m.media-amazon.com/images/M/MV5BNjUwODUwODc4Nl5BMl5BanBnXkFtZTcwNzUwNDUyMQ@@._V1_FMjpg_UX1000_.jpg",
+       	"year":"2006",
+       	"description":"An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston.",
+       	"duration":"151 minutes",
+       	"genre":["Crime","Drama","Thriller"]
+    	},
+    	{
+       	"title":"The Social Network",
+       	"picture_link":"https://m.media-amazon.com/images/M/MV5BNzAwMjg2ODkwNV5BMl5BanBnXkFtZTcwODI3NjEwMw@@._V1_FMjpg_UX1000_.jpg",
+       	"year":"2010",
+       	"description":"As Harvard students create the social networking site that would become Facebook, they must deal with both personal and legal issues that arise.",
+       	"duration":"120 minutes",
+       	"genre":["Biography","Drama"]
+    	}
+  	  ]
